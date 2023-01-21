@@ -3,26 +3,27 @@
 
 ### Description
 Suppose you are going to develop apps about university and will have following university member.
+```
 Student -> Has student id
-Can learning
 
 Lecturer -> Has lecturer id
-Can teaching
 
 Assistants -> Has employee id
+```
 
-All the members should have a name & campus id.
-There will be a course class where the lecturer will teach and the students will learn.
-In some courses, Assistant sometimes can act as the teacher.
-Because assistant is also a student, in some courses he can act as a student to learn.
+All the members should _have a _name_ & campus id_.  
+There will be a course class where the lecturer will teach and the students will learn.  
+In some courses, Assistant sometimes _can act as the teacher_.  
+Because _assistant is also a student_, in some courses he can _act as a student to learn_.  
 How would you design the class ?
 
 
 ### Example
 
 #### Note
-Below is just one of the possible solutions, there will be multiple solutions that could be applied.
-As you learn & have more understanding about OOP, you might be able to see the flaw of the design below.
+_Below is just one of the possible solutions, there will be multiple solutions that could be applied._  
+
+_As you learn & have more understanding about OOP, you might be able to see the flaw of the design below._
 ```
 class CampusMember {
     protected String memberId;
@@ -125,4 +126,30 @@ public class Example {
     }
 }
 
+```
+
+### Additional Requirement
+After a while, the university decided to allow person have a who wants to have trial, to follow a course as a temporary student.  
+This person is not member of campus.
+```
+class GuestStudent implements Learner {
+    private String name;
+
+    public GuestStudent(String name) {
+        this.name = name;
+    }
+
+    @Override
+    public void learn() {
+        System.out.println(String.format("Guest student %s is learning", name));
+    }
+}
+/* main */
+GuestStudent guestStudent = new GuestStudent("Mukhtar");
+
+List<Learner> learners = new ArrayList();
+        learners.add(student1);
+        learners.add(student2);
+        learners.add(ast1); 
+        learners.add(guestStudent);
 ```
