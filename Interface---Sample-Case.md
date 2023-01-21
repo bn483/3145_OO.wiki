@@ -13,8 +13,8 @@ Assistants -> Has employee id
 
 All the members should _have a _name_ & campus id_.  
 There will be a course class where the lecturer will teach and the students will learn.  
-In some courses, Assistant sometimes _can act as the teacher_.  
-Because _assistant is also a student_, in some courses he can _act as a student to learn_.  
+In some courses, Assistant _can act as the teacher_.  
+Because _assistant is also a student_, in some courses he also can _act as a student to learn_.  
 How would you design the class ?
 
 
