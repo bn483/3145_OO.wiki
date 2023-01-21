@@ -98,3 +98,6 @@ class SpeedBoat implements Racer, Swimmer { // implement Racer & Swimmer
     }
 }
 ```
+
+### Sample Case
+[Sample Case](https://github.com/bn483/3145_OO/wiki/Interface---Sample-Case)
